@@ -177,6 +177,14 @@ div[data-testid="stAlert"] p,
 div[data-testid="stAlert"] span {
     color: #26352b !important;
 }
+/* WIDOCZNE ODPOWIEDZI W QUIZIE */
+[data-testid="stRadio"] label,
+[data-testid="stRadio"] label *,
+div[role="radiogroup"] label,
+div[role="radiogroup"] label * {
+    color: #fff4d8 !important;
+    opacity: 1 !important;
+}
 </style>
 
 """, unsafe_allow_html=True)
