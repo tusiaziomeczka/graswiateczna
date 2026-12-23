@@ -30,20 +30,21 @@ st.markdown("""
     padding-top: 2rem;
 }
 
-/* Nagłówki */
+/* NAGŁÓWKI */
 h1, h2, h3, h4 {
     color: #f7e9c5 !important;
     font-family: 'Playfair Display', serif !important;
 }
 
-/* Zwykły tekst */
-p, label, .stMarkdown, [data-testid="stMarkdownContainer"],
+/* ZWYKŁY TEKST – JASNY NA CIEMNYM TLE */
+p, label, .stMarkdown, 
+[data-testid="stMarkdownContainer"],
 .stText, li, span {
-    color: #f7f0df;
+    color: #f7f0df !important;
     font-family: 'DM Sans', sans-serif;
 }
 
-/* Panele */
+/* PANELE */
 .hero, .panel {
     border: 1px solid rgba(216,182,106,.4);
     border-radius: 22px;
@@ -72,7 +73,7 @@ p, label, .stMarkdown, [data-testid="stMarkdownContainer"],
     letter-spacing: .5rem;
 }
 
-/* Pytania */
+/* PYTANIA */
 .question {
     font-family: 'Playfair Display', serif;
     font-size: clamp(1.45rem, 4vw, 2.1rem);
@@ -82,7 +83,7 @@ p, label, .stMarkdown, [data-testid="stMarkdownContainer"],
     padding: 1.2rem .2rem;
 }
 
-/* Złote karty */
+/* ZŁOTE KARTY */
 .gold {
     background: linear-gradient(135deg,#f7e7b5,#d5ae59 50%,#f8e9bd);
     color: #382b13 !important;
@@ -92,11 +93,11 @@ p, label, .stMarkdown, [data-testid="stMarkdownContainer"],
     text-align: center;
 }
 
-.gold h2, .gold p, .gold small {
+.gold h2, .gold p, .gold small, .gold div {
     color: #382b13 !important;
 }
 
-/* Przyciski */
+/* PRZYCISKI */
 div.stButton > button {
     border-radius: 14px;
     border: 1px solid #d8b66a;
@@ -106,13 +107,16 @@ div.stButton > button {
     min-height: 3.1rem;
 }
 
+div.stButton > button * {
+    color: #1b2c23 !important;
+}
+
 div.stButton > button:hover {
     filter: brightness(1.08);
-    color: #102c25 !important;
     border-color: #f5dfa4;
 }
 
-/* Liczniki */
+/* LICZNIKI */
 div[data-testid="stMetric"] {
     background: rgba(255,255,255,.07);
     padding: 12px 16px;
@@ -125,84 +129,56 @@ div[data-testid="stMetric"] [data-testid="stMetricValue"] {
     color: #fff4d8 !important;
 }
 
-/* Odpowiedzi w quizie i kolędach */
+/* NAJWAŻNIEJSZE: ODPOWIEDZI W QUIZIE I KOLĘDACH */
+div[data-testid="stRadio"] label,
+div[data-testid="stRadio"] label *,
+div[data-testid="stRadio"] [role="radiogroup"] *,
 div[role="radiogroup"] label,
-div[role="radiogroup"] label p,
-div[role="radiogroup"] label div,
-[data-testid="stWidgetLabel"],
-[data-testid="stWidgetLabel"] p {
+div[role="radiogroup"] label * {
+    color: #fff4d8 !important;
+    -webkit-text-fill-color: #fff4d8 !important;
+    opacity: 1 !important;
+}
+
+/* ETYKIETY PYTAŃ NAD ODPOWIEDZIAMI */
+div[data-testid="stWidgetLabel"],
+div[data-testid="stWidgetLabel"] *,
+div[data-testid="stRadio"] p {
     color: #fff4d8 !important;
 }
 
-/* Pola wyboru */
-.stSelectbox div,
+/* POLA WYBORU I WPISYWANIA */
+.stSelectbox label,
+.stTextInput label,
+.stTextArea label {
+    color: #fff4d8 !important;
+}
+
 .stTextInput input,
 .stTextArea textarea {
-    color: #fff4d8 !important;
-}
-
-/* Komunikaty */
-div[data-testid="stAlert"] p,
-div[data-testid="stAlert"] span {
-    color: #fff4d8 !important;
-}
-
-/* Tekst pomocniczy */
-small, .stCaption {
-    color: #e4d3a8 !important;
-}
-
-/* Linie i separatory */
-hr {
-    border-color: rgba(216,182,106,.35);
-}
-/* POPRAWKA: ciemny tekst na białych tłach */
-div[role="radiogroup"] label,
-div[role="radiogroup"] label p,
-div[role="radiogroup"] label span,
-div[data-testid="stRadio"] label,
-div[data-testid="stRadio"] p {
     color: #26352b !important;
 }
 
-/* Tekst w polach wyboru */
-div[data-baseweb="select"] *,
+/* ROZWIJANE MENU – CIEMNY TEKST NA JASNYM TLE */
 div[data-baseweb="popover"] *,
 div[data-baseweb="menu"] * {
     color: #26352b !important;
 }
 
-/* Tekst w jasnych komunikatach */
+/* KOMUNIKATY Z JASNYM TŁEM */
 div[data-testid="stAlert"] p,
 div[data-testid="stAlert"] span {
     color: #26352b !important;
-/* JASNE I CZYTELNE ODPOWIEDZI – QUIZ, KOLĘDY I PIOSENKI */
-[data-testid="stRadio"] label,
-[data-testid="stRadio"] label *,
-[data-testid="stRadio"] p,
-div[role="radiogroup"] label,
-div[role="radiogroup"] label *,
-div[role="radiogroup"] p {
-    color: #fff4d8 !important;
-    opacity: 1 !important;
 }
 
-/* Tekst podpowiedzi i pytań */
-[data-testid="stAlert"] p,
-[data-testid="stAlert"] span {
-    color: #26352b !important;
+/* TEKST POMOCNICZY */
+small, .stCaption {
+    color: #e4d3a8 !important;
 }
-/* OSTATECZNA POPRAWKA – TEKST ODPOWIEDZI W QUIZIE */
-[data-testid="stRadio"],
-[data-testid="stRadio"] *,
-[data-testid="stRadio"] label,
-[data-testid="stRadio"] label *,
-[data-testid="stRadio"] p,
-label[data-baseweb="radio"],
-label[data-baseweb="radio"] * {
-    color: #fff4d8 !important;
-    -webkit-text-fill-color: #fff4d8 !important;
-    opacity: 1 !important;
+
+/* LINIE */
+hr {
+    border-color: rgba(216,182,106,.35);
 }
 </style>
 
