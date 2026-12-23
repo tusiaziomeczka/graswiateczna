@@ -156,6 +156,27 @@ small, .stCaption {
 hr {
     border-color: rgba(216,182,106,.35);
 }
+/* POPRAWKA: ciemny tekst na białych tłach */
+div[role="radiogroup"] label,
+div[role="radiogroup"] label p,
+div[role="radiogroup"] label span,
+div[data-testid="stRadio"] label,
+div[data-testid="stRadio"] p {
+    color: #26352b !important;
+}
+
+/* Tekst w polach wyboru */
+div[data-baseweb="select"] *,
+div[data-baseweb="popover"] *,
+div[data-baseweb="menu"] * {
+    color: #26352b !important;
+}
+
+/* Tekst w jasnych komunikatach */
+div[data-testid="stAlert"] p,
+div[data-testid="stAlert"] span {
+    color: #26352b !important;
+}
 </style>
 
 """, unsafe_allow_html=True)
