@@ -192,6 +192,18 @@ div[role="radiogroup"] p {
 [data-testid="stAlert"] span {
     color: #26352b !important;
 }
+/* OSTATECZNA POPRAWKA – TEKST ODPOWIEDZI W QUIZIE */
+[data-testid="stRadio"],
+[data-testid="stRadio"] *,
+[data-testid="stRadio"] label,
+[data-testid="stRadio"] label *,
+[data-testid="stRadio"] p,
+label[data-baseweb="radio"],
+label[data-baseweb="radio"] * {
+    color: #fff4d8 !important;
+    -webkit-text-fill-color: #fff4d8 !important;
+    opacity: 1 !important;
+}
 </style>
 
 """, unsafe_allow_html=True)
