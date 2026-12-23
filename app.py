@@ -16,12 +16,13 @@ st.set_page_config(
 # -------------------- WYGLĄD --------------------
 
 st.markdown("""
+
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap');
 
 .stApp {
     background: radial-gradient(ellipse at top, #21483a 0%, #102c25 52%, #091d19 100%);
-    color: #f7f0df;
+    color: #f7f0df !important;
 }
 
 .block-container {
@@ -29,16 +30,20 @@ st.markdown("""
     padding-top: 2rem;
 }
 
-h1, h2, h3 {
-    font-family: 'Playfair Display', serif !important;
+/* Nagłówki */
+h1, h2, h3, h4 {
     color: #f7e9c5 !important;
+    font-family: 'Playfair Display', serif !important;
 }
 
-p, label, .stMarkdown {
+/* Zwykły tekst */
+p, label, .stMarkdown, [data-testid="stMarkdownContainer"],
+.stText, li, span {
     color: #f7f0df;
     font-family: 'DM Sans', sans-serif;
 }
 
+/* Panele */
 .hero, .panel {
     border: 1px solid rgba(216,182,106,.4);
     border-radius: 22px;
@@ -58,80 +63,101 @@ p, label, .stMarkdown {
 }
 
 .hero p, .muted {
-    color: #e4d3a8;
+    color: #e4d3a8 !important;
     text-align: center;
 }
 
 .orn {
-    color: #d8b66a;
+    color: #d8b66a !important;
     letter-spacing: .5rem;
 }
 
+/* Pytania */
 .question {
     font-family: 'Playfair Display', serif;
     font-size: clamp(1.45rem, 4vw, 2.1rem);
     line-height: 1.35;
     text-align: center;
-    color: #fff4d8;
+    color: #fff4d8 !important;
     padding: 1.2rem .2rem;
 }
 
+/* Złote karty */
 .gold {
     background: linear-gradient(135deg,#f7e7b5,#d5ae59 50%,#f8e9bd);
-    color: #382b13;
+    color: #382b13 !important;
     border: 3px double #9b762d;
     border-radius: 20px;
     padding: 2rem 1.4rem;
     text-align: center;
 }
 
-.gold h2, .gold p {
+.gold h2, .gold p, .gold small {
     color: #382b13 !important;
 }
 
+/* Przyciski */
 div.stButton > button {
     border-radius: 14px;
     border: 1px solid #d8b66a;
     background: linear-gradient(135deg,#e1c47d,#c59b47);
-    color: #1b2c23;
+    color: #1b2c23 !important;
     font-weight: 800;
     min-height: 3.1rem;
 }
 
 div.stButton > button:hover {
     filter: brightness(1.08);
-    color: #102c25;
+    color: #102c25 !important;
     border-color: #f5dfa4;
 }
 
+/* Liczniki */
 div[data-testid="stMetric"] {
     background: rgba(255,255,255,.07);
     padding: 12px 16px;
     border: 1px solid rgba(216,182,106,.25);
     border-radius: 14px;
 }
-/* Poprawa czytelności tekstu na jasnych elementach */
-.stRadio label,
-.stRadio p,
-.stSelectbox label,
-.stTextInput label,
-.stTextArea label,
-.stMarkdown,
-[data-testid="stWidgetLabel"] {
-    color: #26352b !important;
+
+div[data-testid="stMetric"] label,
+div[data-testid="stMetric"] [data-testid="stMetricValue"] {
+    color: #fff4d8 !important;
 }
 
-/* Tekst w polach wyboru */
+/* Odpowiedzi w quizie i kolędach */
+div[role="radiogroup"] label,
+div[role="radiogroup"] label p,
+div[role="radiogroup"] label div,
+[data-testid="stWidgetLabel"],
+[data-testid="stWidgetLabel"] p {
+    color: #fff4d8 !important;
+}
+
+/* Pola wyboru */
 .stSelectbox div,
-.stRadio div {
-    color: #26352b;
+.stTextInput input,
+.stTextArea textarea {
+    color: #fff4d8 !important;
 }
 
-/* Tekst w komunikatach */
-.stAlert p {
-    color: #26352b !important;
+/* Komunikaty */
+div[data-testid="stAlert"] p,
+div[data-testid="stAlert"] span {
+    color: #fff4d8 !important;
+}
+
+/* Tekst pomocniczy */
+small, .stCaption {
+    color: #e4d3a8 !important;
+}
+
+/* Linie i separatory */
+hr {
+    border-color: rgba(216,182,106,.35);
 }
 </style>
+
 """, unsafe_allow_html=True)
 
 
