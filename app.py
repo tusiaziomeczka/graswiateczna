@@ -176,14 +176,21 @@ div[data-baseweb="menu"] * {
 div[data-testid="stAlert"] p,
 div[data-testid="stAlert"] span {
     color: #26352b !important;
-}
-/* WIDOCZNE ODPOWIEDZI W QUIZIE */
+/* JASNE I CZYTELNE ODPOWIEDZI – QUIZ, KOLĘDY I PIOSENKI */
 [data-testid="stRadio"] label,
 [data-testid="stRadio"] label *,
+[data-testid="stRadio"] p,
 div[role="radiogroup"] label,
-div[role="radiogroup"] label * {
+div[role="radiogroup"] label *,
+div[role="radiogroup"] p {
     color: #fff4d8 !important;
     opacity: 1 !important;
+}
+
+/* Tekst podpowiedzi i pytań */
+[data-testid="stAlert"] p,
+[data-testid="stAlert"] span {
+    color: #26352b !important;
 }
 </style>
 
