@@ -110,6 +110,27 @@ div[data-testid="stMetric"] {
     border: 1px solid rgba(216,182,106,.25);
     border-radius: 14px;
 }
+/* Poprawa czytelności tekstu na jasnych elementach */
+.stRadio label,
+.stRadio p,
+.stSelectbox label,
+.stTextInput label,
+.stTextArea label,
+.stMarkdown,
+[data-testid="stWidgetLabel"] {
+    color: #26352b !important;
+}
+
+/* Tekst w polach wyboru */
+.stSelectbox div,
+.stRadio div {
+    color: #26352b;
+}
+
+/* Tekst w komunikatach */
+.stAlert p {
+    color: #26352b !important;
+}
 </style>
 """, unsafe_allow_html=True)
 
@@ -124,66 +145,65 @@ div[data-testid="stMetric"] {
 CAROLS = [
     {
         "title": "Cicha noc",
-        "hint": "Spokojna, bardzo znana kolęda o narodzinach Jezusa."
+        "hint": "Cicha noc, święta noc,\nPokój niesie ludziom wszem."
     },
     {
         "title": "Wśród nocnej ciszy",
-        "hint": "Kolęda opowiadająca o pasterzach, którzy dowiadują się o narodzinach Jezusa."
+        "hint": "Wśród nocnej ciszy głos się rozchodzi:\nWstańcie, pasterze, Bóg się wam rodzi."
     },
     {
         "title": "Bóg się rodzi",
-        "hint": "Uroczysta polska kolęda nazywana królową polskich kolęd."
+        "hint": "Bóg się rodzi, moc truchleje,\nPan niebiosów obnażony."
     },
     {
         "title": "Dzisiaj w Betlejem",
-        "hint": "Radosna kolęda, która opowiada o wydarzeniach w Betlejem."
+        "hint": "Dzisiaj w Betlejem, dzisiaj w Betlejem\nWesoła nowina."
     },
     {
         "title": "Przybieżeli do Betlejem",
-        "hint": "Kolęda o pasterzach spieszących do stajenki."
+        "hint": "Przybieżeli do Betlejem pasterze,\nGrając skocznie Dzieciąteczku na lirze."
     },
     {
         "title": "Lulajże Jezuniu",
-        "hint": "Kołysanka śpiewana małemu Jezusowi."
+        "hint": "Lulajże, Jezuniu, moja perełko,\nLulaj, ulubione me pieścidełko."
     },
     {
         "title": "Gdy śliczna Panna",
-        "hint": "Spokojna kolęda opowiadająca o Maryi i małym Jezusie."
+        "hint": "Gdy śliczna Panna Syna kołysała,\nZ wielkim weselem tak Jemu śpiewała."
     },
     {
         "title": "Jezus malusieńki",
-        "hint": "Kolęda o małym Jezusie leżącym w ubogiej stajence."
+        "hint": "Jezus malusieńki leży wśród stajenki,\nPłacze z zimna, nie dała Mu Matusia sukienki."
     },
     {
         "title": "Skrzypi wóz",
-        "hint": "Wesoła, skoczna polska piosenka świąteczna."
+        "hint": "Wesoła piosenka o skrzypiącym wozie,\nktórym podróżują świąteczni goście."
     },
     {
         "title": "Pójdźmy wszyscy do stajenki",
-        "hint": "Kolęda zachęcająca wszystkich do odwiedzenia stajenki."
+        "hint": "Pójdźmy wszyscy do stajenki,\nDo Jezusa i Panienki."
     },
     {
         "title": "Merry Christmas Everyone",
-        "hint": "Przebojowa piosenka świąteczna Shakin' Stevensa."
+        "hint": "Snow is falling, all around me...\nWszyscy świętują i życzą sobie wesołych świąt!"
     },
     {
         "title": "Jingle Bells",
-        "hint": "Znana na całym świecie piosenka o dzwoneczkach i zimowej przejażdżce."
+        "hint": "Jingle bells, jingle bells,\nJingle all the way."
     },
     {
         "title": "Gdy się Chrystus rodzi",
-        "hint": "Kolęda opowiadająca o aniołach zwiastujących narodziny Chrystusa."
+        "hint": "Gdy się Chrystus rodzi i na świat przychodzi,\nCiemna noc w jasności promienistej brodzi."
     },
     {
         "title": "Last Christmas",
-        "hint": "Świąteczny hit zespołu Wham! o miłosnym rozczarowaniu."
+        "hint": "Last Christmas I gave you my heart...\nPiosenka o miłości i złamanym sercu."
     },
     {
         "title": "All I Want for Christmas Is You",
-        "hint": "Wielki świąteczny przebój Mariah Carey."
-    }
+        "hint": "I don't want a lot for Christmas...\nW święta liczy się tylko jedna osoba."
+    },
 ]
-
 
 def draw_carol():
     """Losuje utwór i cztery odpowiedzi, zawsze z prawidłowym tytułem."""
